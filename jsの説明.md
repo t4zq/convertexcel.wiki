@@ -60,6 +60,8 @@ const excelDataInput = document.getElementById('excel-data-input');
  * @returns {Array<Array<string>>} 解析されたデータ配列
  */
 ```
+</details>
+
 ```JavaScript
 function parseExcelData(inputData) {
 ```
@@ -71,5 +73,5 @@ try {
     let maxCols = 0;
 ```
 ```JavaScript
-   for (let i = 0; i < lines.length; i++) {
+for (let i = 0; i < lines.length; i++) {
 ```
