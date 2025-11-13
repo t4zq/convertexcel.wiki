@@ -64,7 +64,7 @@ const excelDataInput = document.getElementById('excel-data-input');
  */
 ```
 `@param`と`@returns`はそれぞれ`function`の入力と出力を表している  
-$`y=f(x)`$ で考えるとわかりやすいのでは
+$`y=f(x)`$ で考えるとわかりやすいのでは  
 `string`は`document`がオブジェクトに対してプリミティブで文字列を表す  
 簡単に言うと、`document`は「ウェブページそのものを操作するための道具」であり、`string`は「文字というデータそのもの」
 ```JavaScript
