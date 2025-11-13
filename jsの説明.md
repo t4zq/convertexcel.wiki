@@ -52,5 +52,5 @@ const excelDataInput = document.getElementById('excel-data-input');
 <textarea id="excel-data-input" rows="10" style="width: 100%;" placeholder="Excelからコピーしたデータをここに貼り付けてください..."></textarea>
 ```
 これは、`HTML`で指定された`id="excel-data-input"`を持つ要素を、`JavaScript`で操作対象として取得するコードである</br>
-`document`（`HTML`文書）に対して`getElementById`というメソッドを呼び出し、引数に`'excel-data-input'`を渡している</br>
+`document`（`HTML`文書）に対して`getElementById`というメソッドを呼び出し、引数に`'excel-data-input'`を渡している  
 そして、取得した要素（この場合は`<textarea>`）を、`const excelDataInput`という名前の定数に代入（格納）している
